@@ -123,7 +123,7 @@ Technical projects and experiments involving Linux, networking, system administr
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-kaveh77&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="165" alt="Most used programming languages"/>
+<img src="https://streak-stats.demolab.com?user=m-kaveh77&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak"/>
 
 </div>
 
