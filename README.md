@@ -40,7 +40,7 @@ focus:
   - Networking & Infrastructure
   - Artificial Intelligence
 mindset: Build things that matter.
-currently_building: Adminova
+currently_building: Skillora
 mission: Turn complex ideas into elegant, reliable solutions.
 ```
 
